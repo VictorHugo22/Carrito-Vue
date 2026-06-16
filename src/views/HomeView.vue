@@ -42,9 +42,12 @@
 
         <div v-else>
             <ProductGrid :products="productos" />
+            <!-- Componente hijo, Manda la variable productos como prop llamada products. -->
         </div>
 
         <button class="btn btn-success" @click="cargarProductos">
+            <!-- btn btn-success: btn es la clase base para que un boton tenga estilo Bootstrap
+             btn-success: le da un estilo verde -->
             Recargar
         </button>
     </section>
